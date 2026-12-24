@@ -1,5 +1,6 @@
 ---
 title: "Contextual BI-Directional Attention Flow With Embeddings From Language Models: A Generative Approach to Emotion Detection"
+description-meta: "Conference paper on detecting emotion in text that lacks emotional words, using bi-directional attention flow and language model embeddings."
 date: 2021-06-30
 author:
   - name: Prashant Kumar Nag

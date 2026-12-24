@@ -1,5 +1,6 @@
 ---
 title: "Expanding AI's Role in Healthcare Applications: A Systematic Review of Emotional and Cognitive Analysis Techniques"
+description-meta: "Systematic review in IEEE Access (2025) of AI in healthcare, focused on emotional and cognitive analysis and patient-centered care."
 date: 2025-01-01
 author:
   - name: Prashant Kumar Nag

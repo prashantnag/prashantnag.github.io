@@ -1,5 +1,6 @@
 ---
 title: "Yolov5-Based Attention Mechanism for Gesture Recognition in Complex Environment"
+description-meta: "A YOLOv5-based attention mechanism for gesture recognition that handles varying scales, occlusion and complex backgrounds."
 date: 2024-11-01
 author:
   - name: Deepak Kumar Khare

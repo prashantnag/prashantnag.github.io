@@ -1,5 +1,6 @@
 ---
 title: "Question Bank: Computation and Visualization through Scilab"
+description-meta: "Book chapter: a question bank on computation and visualization with Scilab."
 date: 2017-05-01
 author:
   - name: Prashant Kumar Nag

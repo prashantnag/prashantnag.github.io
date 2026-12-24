@@ -1,24 +1,55 @@
 ---
 title: 'Dr. Prashant Kumar Nag'
 subtitle: "Assistant Professor<br>Department of Computer Applications<br>Galgotias College of Engineering and Technology, Greater Noida, India"
-pagetitle: "Prashant Kumar Nag"
+pagetitle: "Dr. Prashant Kumar Nag | AI & NLP Researcher, GCET"
+description-meta: "Assistant Professor at GCET, Greater Noida, researching AI, NLP and emotion detection in healthcare. Publications, teaching, talks and research guides."
 about:
   template: trestles
-  image: images/passport.png
+  image: images/passport.jpg
+  image-alt: "Portrait of Dr. Prashant Kumar Nag"
   links:
-    - text: "{{< fa brands github title='GitHub' >}}"
+    - text: "{{< fa brands github title='GitHub' >}} [GitHub]{.visually-hidden}"
       href: https://github.com/prashantnag
-    - text: "{{< ai google-scholar title='Google Scholar' >}}"
+    - text: "{{< ai google-scholar title='Google Scholar' >}} [Google Scholar]{.visually-hidden}"
       href: https://scholar.google.com/citations?user=REku3NkAAAAJ
-    - text: "{{< ai cv title='CV' >}}"
+    - text: "{{< ai cv title='CV' >}} [CV]{.visually-hidden}"
       href: cv/index.qmd
-    - text: "{{< fa brands linkedin title='LinkedIn' >}}"
+    - text: "{{< fa brands linkedin title='LinkedIn' >}} [LinkedIn]{.visually-hidden}"
       href: https://www.linkedin.com/in/prashantnag/
-    - text: "{{< fa brands youtube title='YouTube' >}}"
+    - text: "{{< fa brands youtube title='YouTube' >}} [YouTube]{.visually-hidden}"
       href: https://www.youtube.com/@ResearchInfuser
 comments: false
 toc: false
 page-layout: full
+title-prefix: ""
+open-graph:
+  description: "Assistant Professor at GCET, Greater Noida, researching AI, NLP and emotion detection in healthcare. Publications, teaching, talks and research guides."
+twitter-card:
+  description: "Assistant Professor at GCET, Greater Noida, researching AI, NLP and emotion detection in healthcare. Publications, teaching, talks and research guides."
+include-in-header:
+  - text: |
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Prashant Kumar Nag",
+        "honorificPrefix": "Dr.",
+        "jobTitle": "Assistant Professor",
+        "url": "https://prashantnag.com/",
+        "image": "https://prashantnag.com/images/passport.jpg",
+        "worksFor": {"@type": "CollegeOrUniversity", "name": "Galgotias College of Engineering and Technology"},
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "Maulana Azad National Institute of Technology", "url": "https://www.manit.ac.in/"},
+        "knowsAbout": ["Natural Language Processing", "Emotion Recognition", "Affective Computing", "Healthcare Informatics"],
+        "sameAs": [
+          "https://orcid.org/0000-0002-1601-1455",
+          "https://scholar.google.com/citations?user=REku3NkAAAAJ",
+          "https://www.scopus.com/authid/detail.uri?authorId=57408214000",
+          "https://www.semanticscholar.org/author/Prashant-Kumar-Nag/2147432391",
+          "https://github.com/prashantnag",
+          "https://www.linkedin.com/in/prashantnag/"
+        ]
+      }
+      </script>
 
 listing:
   - id: recent-publications
@@ -54,6 +85,8 @@ listing:
     sort-ui: false
     filter-ui: false
 ---
+
+I am an Assistant Professor and researcher specializing in Artificial Intelligence, Natural Language Processing, and Affective Computing. I hold a Ph.D. from MANIT Bhopal, with research interests in Human Emotion Recognition and AI for Healthcare. Through ResearchInfuser, I promote reproducible research and open-source academic tools.
 
 ```{=html}
 <nav class="home-actions" aria-label="Explore my work">

@@ -1,5 +1,6 @@
 ---
 title: "ResearchInfuser Blog"
+description-meta: "All ResearchInfuser posts: practical tools and workflows for PhD scholars and researchers."
 search: false
 listing:
   sort: "date desc"

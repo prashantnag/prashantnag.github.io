@@ -1,5 +1,6 @@
 ---
 title: "Research"
+description-meta: "Journal articles, conference papers and book chapters by Prashant Kumar Nag on emotion detection, natural language processing and AI in healthcare."
 exclude-from-recent: true
 listing:
   - id: publications-counts

@@ -1322,3 +1322,31 @@ $pill-colors: (
     padding: 0.4rem 0.6rem;
     margin: 0.5rem 0 0 0;
 }
+
+// Cookie banner: compact on phones so it does not cover the page
+@media (max-width: 767.98px) {
+    .termsfeed-com---nb.termsfeed-com---nb-simple {
+        max-width: 100%;
+
+        .cc-nb-main-container {
+            padding: 1rem;
+        }
+
+        .cc-nb-title {
+            font-size: 1rem;
+        }
+
+        .cc-nb-text {
+            font-size: 0.875rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .cc-nb-okagree,
+        .cc-nb-reject,
+        .cc-nb-changep {
+            display: inline-block;
+            width: auto;
+            padding: 0.5rem 0.75rem;
+        }
+    }
+}

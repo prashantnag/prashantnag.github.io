@@ -1,5 +1,6 @@
 ---
 title: "Text-based emotion recognition using contextual phrase embedding model"
+description-meta: "A text-based emotion recognition model using contextual phrase embeddings, with a domain-specific lexicon built from Skip-Gram and FrameNet."
 date: 2021-06-30
 author:
   - name: Prashant Kumar Nag

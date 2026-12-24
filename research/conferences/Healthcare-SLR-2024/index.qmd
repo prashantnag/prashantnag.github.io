@@ -1,5 +1,6 @@
 ---
 title: "Leveraging Text Data in Healthcare: A Systematic Review of AI-Driven Emotional Analysis and Patient-Centric Innovations"
+description-meta: "Systematic review of how AI, deep learning and emotional analysis of text have influenced patient care and outcomes."
 date: 2024-12-01
 author:
   - name: Prashant Kumar Nag

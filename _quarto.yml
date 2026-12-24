@@ -14,15 +14,16 @@ website:
     Natural Language Processing and Human Emotion Analysis.
     Creator of ResearchInfuser.
 
+  image: images/passport.jpg
+  image-alt: "Portrait of Dr. Prashant Kumar Nag"
+
   open-graph: true
 
   twitter-card:
+    card-style: summary
     creator: "@prashantnag93"
 
-  google-analytics:
-    tracking-id: "G-8NSMVYVH2C"
-    anonymize-ip: true
-
+  # Google Analytics is loaded from header.html, only after cookie consent
   cookie-consent:
     type: express
     style: simple
@@ -40,7 +41,8 @@ website:
 
     tools:
       - icon: rss
-        href: index.xml
+        href: feed.xml
+        text: "RSS feed"
 
     left:
 
@@ -121,11 +123,12 @@ website:
   page-footer:
     left: >-
       © 2016–2026, Prashant Kumar Nag
-      <a rel="me" href="https://github.com/prashantnag"></a>
+      <a rel="me" href="https://github.com/prashantnag" aria-label="GitHub profile"></a>
 
     right:
       - icon: github
         href: https://github.com/prashantnag
+        aria-label: GitHub
 
     background: "#234460"
 
@@ -141,6 +144,7 @@ freeze: auto
 
 format:
   html:
+    canonical-url: true
     theme:
       - default
       - styles.scss

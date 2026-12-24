@@ -1,5 +1,6 @@
 ---
 title: "Teaching"
+description-meta: "Courses taught by Dr. Prashant Kumar Nag, listed by academic year from 2015–16 to 2025–26."
 listing:
   - id: ay_25-26
     contents: ay_25-26.yml

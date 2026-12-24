@@ -1,5 +1,6 @@
 ---
 title: "Emotional Intelligence Through Artificial Intelligence: NLP and Deep Learning in the Analysis of Healthcare Texts"
+description-meta: "Conference paper reviewing how NLP and deep learning are used to assess emotions in healthcare texts and forecast patient outcomes."
 date: 2023-12-01
 author:
   - name: Prashant Kumar Nag

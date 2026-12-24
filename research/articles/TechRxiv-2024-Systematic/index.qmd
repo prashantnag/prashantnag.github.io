@@ -1,5 +1,6 @@
 ---
 title: "A Systematic Review of AI, Emotional Analysis, and Patient-Centric Applications in Healthcare"
+description-meta: "Preprint of a systematic review of AI, emotional analysis and patient-centric applications, and their effect on clinical outcomes."
 date: 2024-12-01
 author:
   - name: Prashant Kumar Nag

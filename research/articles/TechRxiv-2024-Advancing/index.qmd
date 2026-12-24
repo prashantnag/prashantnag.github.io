@@ -1,5 +1,6 @@
 ---
 title: "Advancing Patient Care through Text Data: A Systematic Review of AI, Emotional Analysis, and Patient-Centric Applications in Healthcare"
+description-meta: "Preprint of a systematic review on how text data, AI and emotional analysis can advance patient care in healthcare settings."
 date: 2024-07-01
 author:
   - name: Prashant Kumar Nag

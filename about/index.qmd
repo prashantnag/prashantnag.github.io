@@ -1,5 +1,6 @@
 ---
 title: "About Me"
+description-meta: "About Dr. Prashant Kumar Nag, Assistant Professor at GCET, Greater Noida: research in AI, NLP and emotion recognition, education and academic profiles."
 comments: false
 sidebar: false
 toc: true

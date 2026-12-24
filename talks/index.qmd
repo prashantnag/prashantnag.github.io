@@ -1,5 +1,6 @@
 ---
 title: "Talks & Presentations"
+description-meta: "Talks, seminars and training sessions by Dr. Prashant Kumar Nag on research workflows, academic writing and computing tools."
 exclude-from-recent: true
 listing:
   - id: talks-counts

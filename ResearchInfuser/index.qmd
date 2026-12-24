@@ -8,11 +8,6 @@ listing:
     sort: "date desc"
     template: ../html/blog/listing.ejs
     categories: true
-  - id: posts_2023
-    contents: "2023/**/index.qmd"
-    sort: "date desc"
-    template: ../html/blog/listing.ejs
-    categories: true
 page-layout: full
 toc-title: Year
 toc-location: right
@@ -43,7 +38,3 @@ First visit? See [Start Here](start-here.qmd).
 ::: {#posts_2026}
 :::
 
-## 2023
-
-::: {#posts_2023}
-:::
