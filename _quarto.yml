@@ -167,3 +167,6 @@ format:
 
     highlight-style: monokai
     smooth-scroll: true
+
+filters:
+  - quartable
